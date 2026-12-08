@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { character, site } from "@/content/site";
-import portrait from "@/assets/portrait.png";
+import portrait from "@/assets/photo.png";
 import { HERO_VIEWBOX, HeroSprite, PixelIcon, Win } from "./pixel";
 import { SectionHead } from "./section-head";
 
@@ -10,7 +10,7 @@ export function CharacterSheet() {
       <SectionHead title="Character sheet" text="Every hero has an origin story. This is mine." />
       <div className="sheet">
         <Win title="Hero" className="portrait">
-          <Image className="photo" src={portrait} alt={`Pixel-art portrait of ${site.name}`} placeholder="empty" />
+          <Image className="photo" src={portrait} alt={`Portrait of ${site.name}`} placeholder="empty" />
           <svg className="px mini" viewBox={HERO_VIEWBOX} aria-hidden="true">
             <HeroSprite />
           </svg>

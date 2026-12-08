@@ -71,7 +71,7 @@ svg.px{shape-rendering:crispEdges}
 .dialog-wrap{margin-top:-56px;position:relative;z-index:2;padding-bottom:clamp(40px,6vw,72px);background:linear-gradient(#1f4a3a 0 56px,var(--bg) 56px)}
 .dialog{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;padding:28px}
 .talk{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:start}
-.face{width:96px;height:96px;margin:6px;image-rendering:pixelated;box-shadow:0 0 0 3px var(--k),0 0 0 6px var(--gold)}
+.face{width:96px;height:96px;margin:6px;object-fit:cover;box-shadow:0 0 0 3px var(--k),0 0 0 6px var(--gold)}
 .speaker{font:13px var(--px);color:var(--gold);margin-bottom:12px}
 .say{font-size:clamp(20px,2.1vw,26px);line-height:1.45;min-height:3em}
 .say::after{content:"";display:inline-block;width:12px;height:12px;margin-left:8px;border:6px solid transparent;border-top:9px solid var(--gold);border-bottom:0;animation:blink .8s steps(1) infinite;vertical-align:middle}
@@ -90,7 +90,7 @@ svg.px{shape-rendering:crispEdges}
 .sheet{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) minmax(0,1fr);gap:32px}
 .portrait{display:grid;place-items:center;background:repeating-conic-gradient(#33275a 0 25%,#2c2150 0 50%) 0 0/32px 32px;min-height:300px}
 .portrait{position:relative;padding:28px 18px}
-.portrait .photo{width:82%;max-width:280px;height:auto;image-rendering:pixelated;box-shadow:0 0 0 4px var(--k),0 0 0 8px var(--gold),10px 10px 0 8px #0d0816}
+.portrait .photo{width:82%;max-width:240px;height:auto;box-shadow:0 0 0 4px var(--k),0 0 0 8px var(--gold),10px 10px 0 8px #0d0816}
 .portrait .mini{position:absolute;right:10px;bottom:8px;width:52px;animation:bob 1.2s steps(2) infinite}
 @keyframes bob{50%{transform:translateY(6px)}}
 .stats{display:grid;gap:0;margin-top:20px}

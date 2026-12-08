@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { site } from "@/content/site";
 import { useGame } from "./game";
-import portrait from "@/assets/portrait.png";
+import portrait from "@/assets/photo.png";
 
 /**
  * The title-screen dialog box: typewriter greeting (click to skip) and a

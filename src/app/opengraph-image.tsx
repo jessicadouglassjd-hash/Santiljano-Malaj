@@ -13,7 +13,7 @@ export const contentType = "image/png";
 // Dusk sky bands, matching the title scene.
 const BANDS = ["#2a1846", "#3d1f5c", "#5e2a6e", "#8f3b78", "#c75a77", "#f08a6c"];
 
-const portrait = `data:image/png;base64,${(await readFile(join(process.cwd(), "src/assets/portrait.png"))).toString("base64")}`;
+const portrait = `data:image/png;base64,${(await readFile(join(process.cwd(), "src/assets/photo.png"))).toString("base64")}`;
 
 export default function Image() {
   return new ImageResponse(
@@ -48,7 +48,7 @@ export default function Image() {
           alt=""
           width={380}
           height={380}
-          style={{ position: "absolute", right: 90, top: 70, border: "8px solid #ffd166", boxShadow: "12px 12px 0 #0d0816", imageRendering: "pixelated" }}
+          style={{ position: "absolute", right: 90, top: 70, border: "8px solid #ffd166", boxShadow: "12px 12px 0 #0d0816", objectFit: "cover" }}
         />
       </div>
     ),
