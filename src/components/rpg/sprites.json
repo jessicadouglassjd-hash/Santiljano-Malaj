@@ -1,0 +1,167 @@
+{
+  "$comment": "Pixel sprites shared by the site (TS) and scripts/render-avatar.py. One character per pixel; '.' is transparent; letters map to palette. Sprites face right.",
+  "palette": {
+    "k": "#1a1020",
+    "r": "#4338ca",
+    "R": "#2e2585",
+    "i": "#6d72f6",
+    "g": "#ffd166",
+    "G": "#c99a1e",
+    "s": "#f2c29b",
+    "S": "#d99a73",
+    "b": "#e4dff0",
+    "B": "#a59cbf",
+    "e": "#7df9ff",
+    "w": "#ffffff",
+    "l": "#6b3f2a",
+    "o": "#2b1d1a",
+    "c": "#7df9ff",
+    "C": "#2bb8d6",
+    "x": "#e0feff",
+    "t": "#8a5a3b",
+    "T": "#5a3a26",
+    "m": "#ff6b4a",
+    "A": "var(--a)",
+    "a": "var(--a2)",
+    "h": "#2b211e",
+    "H": "#4a3a34",
+    "f": "#7a5f55",
+    "d": "#3b2a24",
+    "D": "#261b17",
+    "j": "#2f2f3c",
+    "J": "#1c1c25",
+    "n": "#4a4a60",
+    "u": "#121216",
+    "q": "#24242e"
+  },
+  "hero": {
+    "width": 24,
+    "height": 30,
+    "body": [
+      "......kkkkkk......",
+      "....kkhhhhhhkk....",
+      "...khhhHHHhhhhk...",
+      "..khhhhhhhhhhhhk..",
+      "..kffssssssssffk..",
+      "..kfhhhsssshhhfk..",
+      ".kSsskksssskkssSk.",
+      ".kSsssssSSsssssSk.",
+      "..kdssssssssssdk..",
+      "..kddsddddddsddk..",
+      "..kdddkSSSSkdddk..",
+      "...kddddddddddk...",
+      "....kDddddddDk....",
+      "..kjjjkSSSSkjjjk..",
+      "kjjjjnnuuuunnjjjjk",
+      "kjjjjjnnuunnjjjjjk",
+      "kjJjjjjnuunjjjjJjk",
+      "kjJjjjjjnnjjjjJjks",
+      "kjJjjjjjgjjjjjJjkS",
+      "kjJjjjjjjjjjjjJjk.",
+      "kssJjjjjgjjjjjJjk.",
+      ".kkJjjjjjjjjjjJk..",
+      "..kJjjjjjjjjjjJk..",
+      "..kJJJJJJJJJJJJk..",
+      "...kqqqqqkqqqqqk..",
+      "...kqqqqqkqqqqqk..",
+      "...kqqqqqkqqqqqk.."
+    ],
+    "legs": {
+      "stand": [
+        "....kqqk..kqqk....",
+        "...kqqqqk.kqqqqk..",
+        "...kkkkkk.kkkkkk.."
+      ],
+      "stepA": [
+        ".....kqqkkqqk.....",
+        "....kqqqqqqqqk....",
+        "....kkkkkkkkkk...."
+      ],
+      "stepB": [
+        "...kqqk....kqqk...",
+        "..kqqqqk..kqqqqk..",
+        "..kkkkkk..kkkkkk.."
+      ]
+    },
+    "staffX": 18,
+    "staff": [
+      "..kk..",
+      ".kxck.",
+      "kxxcCk",
+      "kxccCk",
+      "kxcCCk",
+      ".kcCk.",
+      "..kk..",
+      ".kggk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".kggk.",
+      "sktTk.",
+      "SktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".ktTk.",
+      ".kkkk."
+    ],
+    "hand": [
+      19,
+      17
+    ],
+    "crystal": [
+      20.5,
+      3
+    ]
+  },
+  "beetle": {
+    "width": 12,
+    "height": 8,
+    "body": [
+      "k...........",
+      ".k...kkkk...",
+      "..kkkAAAAk..",
+      ".kwkAAaAAAk.",
+      "kkkkAAAaAAAk",
+      ".kkkaAAAaAak",
+      "..kkkkkkkkk."
+    ],
+    "legs": [
+      "..k.k.k.k...",
+      ".k.k.k.k...."
+    ]
+  },
+  "moth": {
+    "width": 10,
+    "height": 6,
+    "frames": [
+      [
+        "kk......kk",
+        "kwk....kwk",
+        "kwwkAAkwwk",
+        ".kkAaaAkk.",
+        "...kAAk...",
+        "....kk...."
+      ],
+      [
+        "..........",
+        "...kAAk...",
+        "kkkAaaAkkk",
+        "kwwkAAkwwk",
+        "kwk.kk.kwk",
+        "kk......kk"
+      ]
+    ]
+  }
+}

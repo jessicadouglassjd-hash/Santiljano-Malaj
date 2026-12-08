@@ -1,0 +1,411 @@
+{
+  "palette": [
+    [
+      "#7dd3fc",
+      "#3b82c4"
+    ],
+    [
+      "#5be3b0",
+      "#2a9d78"
+    ],
+    [
+      "#ffd166",
+      "#c99a1e"
+    ],
+    [
+      "#ff9f85",
+      "#c2412a"
+    ],
+    [
+      "#c58cff",
+      "#7b3fc4"
+    ],
+    [
+      "#5b8def",
+      "#2f5bb5"
+    ],
+    [
+      "#ffa94d",
+      "#c46a12"
+    ],
+    [
+      "#e9e4f5",
+      "#8b82a3"
+    ]
+  ],
+  "bags": [
+    {
+      "title": "Relics",
+      "icon": "relic",
+      "type": "Arcane relic",
+      "badge": "#ff9f85",
+      "sections": [
+        {
+          "title": "Specialties",
+          "items": [
+            {
+              "name": "Machine Learning",
+              "color": "#c58cff",
+              "shade": "#7b3fc4",
+              "text": "Teaches programs to learn from data."
+            },
+            {
+              "name": "AI Engineering",
+              "color": "#ff9f85",
+              "shade": "#c2412a",
+              "text": "Turns models into dependable products."
+            },
+            {
+              "name": "Speech recognition",
+              "color": "#5be3b0",
+              "shade": "#2a9d78",
+              "text": "Turns spoken words into text. Equipped for the voice assistant quest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tomes",
+      "icon": "tome",
+      "type": "Tome of AI arts",
+      "badge": "#ffd166",
+      "sections": [
+        {
+          "title": "AI and machine learning",
+          "items": [
+            {
+              "name": "Python",
+              "color": "#5b8def",
+              "shade": "#2f5bb5",
+              "text": "The tome I open first: AI, data and automation."
+            },
+            {
+              "name": "PyTorch",
+              "color": "#ff7a4a",
+              "shade": "#c2412a",
+              "text": "Builds and trains deep neural networks."
+            },
+            {
+              "name": "TensorFlow",
+              "color": "#ffa94d",
+              "shade": "#c46a12",
+              "text": "Trains models and serves them in production."
+            },
+            {
+              "name": "Scikit-learn",
+              "color": "#5bc0eb",
+              "shade": "#2a7fa8",
+              "text": "Classic machine learning: classify, cluster, predict."
+            },
+            {
+              "name": "Hugging Face",
+              "color": "#ffd166",
+              "shade": "#c99a1e",
+              "text": "A library of pretrained models, ready to fine-tune."
+            },
+            {
+              "name": "OpenAI API",
+              "color": "#5be3b0",
+              "shade": "#2a9d78",
+              "text": "Puts large language models to work inside apps."
+            },
+            {
+              "name": "LangChain",
+              "color": "#8fd694",
+              "shade": "#3f8f4a",
+              "text": "Chains prompts, tools and memory into agents."
+            },
+            {
+              "name": "LlamaIndex",
+              "color": "#c58cff",
+              "shade": "#7b3fc4",
+              "text": "Connects language models to your own data."
+            },
+            {
+              "name": "Vector Databases",
+              "color": "#7dd3fc",
+              "shade": "#3b82c4",
+              "text": "Searches by meaning for retrieval-augmented AI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frontend",
+      "icon": "tool",
+      "type": "Frontend tool",
+      "badge": "#7dd3fc",
+      "sections": [
+        {
+          "title": "Frameworks and libraries",
+          "items": [
+            {
+              "name": "React",
+              "text": "Builds interfaces from small, reusable parts."
+            },
+            {
+              "name": "Next.js",
+              "text": "Ships fast, prerendered React sites like this one."
+            },
+            {
+              "name": "Vue.js",
+              "text": "A gentle, reactive framework for building interfaces."
+            },
+            {
+              "name": "Nuxt.js",
+              "text": "Vue apps with server rendering and file-based routing."
+            },
+            {
+              "name": "Angular",
+              "text": "A full framework for large, structured web apps."
+            },
+            {
+              "name": "Svelte",
+              "text": "Compiles components away for tiny, fast bundles."
+            },
+            {
+              "name": "SvelteKit",
+              "text": "Full-stack apps built on Svelte."
+            },
+            {
+              "name": "Astro",
+              "text": "Content sites that ship almost no JavaScript."
+            }
+          ]
+        },
+        {
+          "title": "CSS frameworks",
+          "items": [
+            {
+              "name": "Tailwind CSS",
+              "text": "Styles at the speed of thought."
+            },
+            {
+              "name": "Bootstrap",
+              "text": "Ready-made responsive layouts and components."
+            },
+            {
+              "name": "Material UI",
+              "text": "Google's Material Design as React components."
+            },
+            {
+              "name": "Chakra UI",
+              "text": "Accessible React components you can theme."
+            },
+            {
+              "name": "shadcn/ui",
+              "text": "Copy-in components built on Radix and Tailwind."
+            },
+            {
+              "name": "DaisyUI",
+              "text": "Component classes on top of Tailwind."
+            },
+            {
+              "name": "Bulma",
+              "text": "A clean, Flexbox-based CSS framework."
+            }
+          ]
+        },
+        {
+          "title": "State management",
+          "items": [
+            {
+              "name": "Redux Toolkit",
+              "text": "Predictable app state with less boilerplate."
+            },
+            {
+              "name": "Zustand",
+              "text": "Small, hook-based state stores."
+            },
+            {
+              "name": "MobX",
+              "text": "State that updates the UI by observation."
+            },
+            {
+              "name": "Jotai",
+              "text": "State as small, composable atoms."
+            },
+            {
+              "name": "Recoil",
+              "text": "Atom-based shared state for React."
+            },
+            {
+              "name": "TanStack Query",
+              "text": "Fetches, caches and syncs server data."
+            }
+          ]
+        },
+        {
+          "title": "Build tools",
+          "items": [
+            {
+              "name": "Vite",
+              "text": "Instant dev server and fast production builds."
+            },
+            {
+              "name": "Webpack",
+              "text": "The configurable bundler behind countless apps."
+            },
+            {
+              "name": "Turbopack",
+              "text": "Rust-powered bundler for Next.js."
+            },
+            {
+              "name": "esbuild",
+              "text": "An extremely fast JavaScript bundler."
+            },
+            {
+              "name": "Rollup",
+              "text": "Lean bundles for libraries."
+            },
+            {
+              "name": "Parcel",
+              "text": "Zero-config bundling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Backend",
+      "icon": "rune",
+      "type": "Backend rune",
+      "badge": "#5be3b0",
+      "sections": [
+        {
+          "title": "Frameworks",
+          "items": [
+            {
+              "name": "Node.js",
+              "text": "JavaScript on the server."
+            },
+            {
+              "name": "Express.js",
+              "text": "Minimal, flexible web server for Node."
+            },
+            {
+              "name": "NestJS",
+              "text": "Structured, TypeScript-first Node backends."
+            },
+            {
+              "name": "Fastify",
+              "text": "High-speed Node web framework."
+            },
+            {
+              "name": "Hono",
+              "text": "Tiny web framework for any JavaScript runtime."
+            },
+            {
+              "name": "Django",
+              "text": "Batteries-included Python web framework."
+            },
+            {
+              "name": "Flask",
+              "text": "Lightweight Python web framework."
+            },
+            {
+              "name": "FastAPI",
+              "text": "Fast, typed Python APIs with auto docs."
+            },
+            {
+              "name": "Spring Boot",
+              "text": "Production-ready Java services."
+            },
+            {
+              "name": "ASP.NET Core",
+              "text": "Cross-platform web apps and APIs in C#."
+            },
+            {
+              "name": "Laravel",
+              "text": "Elegant PHP web framework."
+            }
+          ]
+        },
+        {
+          "title": "Concepts and technologies",
+          "items": [
+            {
+              "name": "REST APIs",
+              "text": "Resource-based HTTP interfaces."
+            },
+            {
+              "name": "GraphQL",
+              "text": "Clients ask for exactly the data they need."
+            },
+            {
+              "name": "WebSockets",
+              "text": "Two-way, real-time connections."
+            },
+            {
+              "name": "Server-Sent Events (SSE)",
+              "text": "Live updates streamed from server to browser."
+            },
+            {
+              "name": "Microservices",
+              "text": "Small services that deploy independently."
+            },
+            {
+              "name": "Middleware",
+              "text": "Shared logic that runs on every request."
+            },
+            {
+              "name": "Authentication",
+              "text": "Proving who a user is."
+            },
+            {
+              "name": "Authorization",
+              "text": "Deciding what a user may do."
+            },
+            {
+              "name": "Background Jobs",
+              "text": "Slow work moved off the request path."
+            },
+            {
+              "name": "Message Queues",
+              "text": "Reliable messaging between services."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Databases",
+      "icon": "chest",
+      "type": "Data vault",
+      "badge": "#c58cff",
+      "sections": [
+        {
+          "title": "Databases",
+          "items": [
+            {
+              "name": "PostgreSQL",
+              "text": "Powerful open-source relational database."
+            },
+            {
+              "name": "MongoDB",
+              "text": "Flexible document database."
+            },
+            {
+              "name": "MySQL",
+              "text": "Widely used relational database."
+            },
+            {
+              "name": "Redis",
+              "text": "In-memory store for caching and queues."
+            },
+            {
+              "name": "SQLite",
+              "text": "A whole database in a single file."
+            },
+            {
+              "name": "Supabase",
+              "text": "Postgres with auth, storage and APIs built in."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
